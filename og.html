@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>ACE — image de partage (1200 × 630)</title>
+<style>
+  /* Fichier autonome : produit assets/og.png via Chrome headless.
+     node99-Sources n'est pas impliqué — voir README.md du dossier.          */
+  @font-face { font-family:"Space Grotesk"; src:url("assets/fonts/space-grotesk-700.woff2") format("woff2"); font-weight:700; font-display:block; }
+  @font-face { font-family:"JetBrains Mono"; src:url("assets/fonts/jetbrains-mono-400.woff2") format("woff2"); font-weight:400; font-display:block; }
+
+  * { box-sizing: border-box; }
+  html, body { margin:0; width:1200px; height:630px; overflow:hidden; }
+  body {
+    position:relative;
+    background:#011E4A;
+    color:#F8F8F8;
+    font-family:"Space Grotesk", sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  body::before {
+    content:""; position:absolute; inset:0;
+    background:
+      radial-gradient(560px 420px at 88% -10%, rgba(1,194,237,.30), transparent 70%),
+      radial-gradient(520px 420px at -10% 110%, rgba(1,194,237,.14), transparent 70%);
+  }
+  body::after {
+    content:""; position:absolute; inset:0; opacity:.085;
+    background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/></filter><rect width='180' height='180' filter='url(%23n)'/></svg>");
+    background-size:180px 180px;
+  }
+  .frame { position:absolute; inset:36px; border:2px solid rgba(248,248,248,.12); }
+  .mark {
+    position:absolute; right:-90px; top:50%; transform:translateY(-50%);
+    width:720px; opacity:.17; z-index:1;
+  }
+  .glow {
+    position:absolute; right:-160px; top:-160px; width:760px; height:760px; z-index:0;
+    background:radial-gradient(circle, rgba(1,194,237,.34) 0%, rgba(1,194,237,0) 68%);
+  }
+  .block {
+    position:absolute; left:96px; top:50%; transform:translateY(-50%);
+    z-index:3; display:flex; flex-direction:column; gap:30px; width:640px;
+  }
+  .kicker {
+    margin:0; font-family:"JetBrains Mono", monospace; font-size:17px;
+    letter-spacing:.20em; text-transform:uppercase; color:#8FE9FB;
+  }
+  .lock { width:520px; height:auto; display:block; }
+  .rule { width:160px; height:3px; background:#01C2ED; border:0; margin:0; }
+  .sub {
+    margin:0; font-size:31px; font-weight:500; line-height:1.35;
+    letter-spacing:-.02em; color:rgba(248,248,248,.86);
+  }
+  .foot {
+    position:absolute; left:96px; bottom:74px; z-index:3;
+    font-family:"JetBrains Mono", monospace; font-size:15px;
+    letter-spacing:.20em; text-transform:uppercase; color:rgba(248,248,248,.55);
+  }
+</style>
+</head>
+<body>
+  <div class="glow"></div>
+  <img class="mark" src="assets/ace-symbol.png" alt="">
+  <div class="frame"></div>
+  <div class="block">
+    <p class="kicker">African Code &amp; Entrepreneurship</p>
+    <img class="lock" src="assets/ace-logo-offwhite.png" alt="ACE — Tech. Create. Innovate.">
+    <hr class="rule">
+    <p class="sub">Tous nos liens, un seul endroit.</p>
+  </div>
+  <p class="foot">RDC · Afrique</p>
+</body>
+</html>
