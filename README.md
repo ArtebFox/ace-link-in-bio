@@ -4,7 +4,7 @@ Page statique **HTML + CSS + JS**, zéro dépendance, zéro build : elle se sert
 telle quelle depuis GitHub Pages.
 
 ```
-09-Link-in-Bio/          ← c'est la racine du futur dépôt GitHub
+09-Link-in-Bio/          ← racine du dépôt GitHub (déploié)
 ├── index.html           page principale (métadonnées de partage incluses)
 ├── css/style.css        charte ACE (miroir de tokens.css)
 ├── js/script.js         ← TOUT EST ICI : la liste des liens
@@ -49,33 +49,31 @@ Liens en place : **Afribook · Pompa Roho · Facebook · TikTok · Instagram · 
 
 ## 2. Mettre en ligne sur GitHub Pages
 
-### Option A — dépôt dédié (recommandée)
+### ✅ Option A — dépôt dédié (en ligne)
 
-Le dossier est déjà autonome : il devient racine de dépôt.
+**Déjà déployé :**
+`https://artebfox.github.io/ace-link-in-bio/`
+Dépôt : `https://github.com/ArtebFox/ace-link-in-bio` (public, branche `main`,
+Pages source `(root)`).
+
+Mettre à jour la page après modification :
 
 ```powershell
 cd "C:\Users\User\Desktop\Ace_brand\ACE\Marketing\Digital Identity\09-Link-in-Bio"
 
-git init
-git add .
-git commit -m "ACE — page link-in-bio"
-git branch -M main
-git remote add origin https://github.com/VOTRE-UTILISATEUR/ace-link-in-bio.git
-git push -u origin main
+git add -A
+git commit -m "Description du changement"
+git push
 ```
 
-> Si Git réclame votre identité avant le premier commit :
+Pages se redéploie seul en ~1 minute.
+
+> Si Git réclame votre identité avant un commit :
 > ```powershell
 > git config user.name  "ACE"
 > git config user.email "votre.adresse@gmail.com"
 > ```
 > (valeurs locales à ce dépôt seulement — modifiables à tout moment)
-
-Puis sur GitHub : **Settings → Pages → Build and deployment →
-Source: Deploy from a branch → `main` / `(root)` → Save.**
-
-La page est disponible sous ~1 minute à :
-`https://VOTRE-UTILISATEUR.github.io/ace-link-in-bio/`
 
 ### Option B — publier depuis le dépôt `Ace_brand`
 
@@ -98,24 +96,15 @@ l'option A.
 
 ---
 
-## 3. Après la mise en ligne (obligatoire)
+## 3. Après la mise en ligne (✅ fait)
 
-Les réseaux sociaux refusent les chemins relatifs pour l'image de partage.
-Dans **`index.html`**, remplacer les deux occurrences de :
+L'URL absolue de l'image de partage est déjà en place dans `index.html` :
 
 ```
-https://VOTRE-UTILISATEUR.github.io/VOTRE-REPO/assets/og.png
+https://artebfox.github.io/ace-link-in-bio/assets/og.png
 ```
 
-par l'URL réelle, puis re-pousser :
-
-```powershell
-git add index.html
-git commit -m "URL absolue de l'image de partage"
-git push
-```
-
-Vérifier le rendu : <https://developers.facebook.com/tools/debug/>
+À revérifier après chaque changement d'image : <https://developers.facebook.com/tools/debug/>
 (et `https://cards-dev.twitter.com/validator`).
 
 ---
