@@ -43,7 +43,7 @@ const LINKS = [
 - une URL `https://` s'ouvre dans un nouvel onglet automatiquement,
   un `mailto:` reste dans l'onglet
 
-Les liens déjà en place : Facebook, Instagram, TikTok, e-mail.
+Liens en place : **Afribook · Pompa Roho · Facebook · TikTok · Instagram · e-mail**.
 
 ---
 

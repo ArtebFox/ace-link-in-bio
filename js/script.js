@@ -15,22 +15,34 @@ const EMAIL = "african.code.entrepreunarship@gmail.com";
 
 const LINKS = [
   {
+    label: "Afribook",
+    handle: "www.afribook.net/u/aceo39",
+    href: "https://www.afribook.net/u/aceo39",
+    icon: "link",
+  },
+  {
+    label: "Pompa Roho",
+    handle: "www.pomparoho.com",
+    href: "https://www.pomparoho.com",
+    icon: "globe",
+  },
+  {
     label: "Facebook",
     handle: "ACE — African Code & Entrepreneurship",
     href: "https://www.facebook.com/profile.php?id=61597680958215",
     icon: "facebook",
   },
   {
-    label: "Instagram",
-    handle: "@african.code.entrepreneurship",
-    href: "https://www.instagram.com/african.code.entrepreneurship/",
-    icon: "instagram",
-  },
-  {
     label: "TikTok",
     handle: "@a_c_e.official",
-    href: "https://www.tiktok.com/@a_c_e.official",
+    href: "https://www.tiktok.com/@a_c_e.official?is_from_webapp=1&sender_device=pc",
     icon: "tiktok",
+  },
+  {
+    label: "Instagram",
+    handle: "@african.code.entrepreneurship",
+    href: "https://www.instagram.com/african.code.entrepreneurship?knvt=MXZ1MXh5dmV4OTh2Yg==",
+    icon: "instagram",
   },
   {
     label: "E-mail",
@@ -39,11 +51,10 @@ const LINKS = [
     icon: "mail",
   },
 
-  /* ————— à venir, à décommenter quand les liens existent —————
-  { label: "Pompa Roho",      handle: "Projet ACE",  href: "https://…", icon: "code" },
-  { label: "Clash of School", handle: "Projet ACE",  href: "https://…", icon: "code" },
+  /* ————— à venir, à décommenter quand le lien existe —————
+  { label: "Clash of School", handle: "Projet ACE",   href: "https://…", icon: "code" },
   { label: "Site web",        handle: "africancode…", href: "https://…", icon: "globe" },
-  ———————————————————————————————————————————————————————— */
+  ————————————————————————————————————————————————————————— */
 ];
 
 /* --------------------------------------------------------------- icônes -- */
